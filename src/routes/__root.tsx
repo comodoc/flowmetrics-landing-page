@@ -4,6 +4,9 @@ import appCss from "../styles.css?url";
 
 /* lovabletoseo:import-start */
 import { lovabletoseoMeta, lovabletoseoLinks, lovabletoseoScripts } from "@/lovabletoseo/meta";
+/* lovabletoseo:nav-import-start */
+import { LovabletoseoNav } from "@/lovabletoseo/nav";
+/* lovabletoseo:nav-import-end */
 /* lovabletoseo:import-end */
 function NotFoundComponent() {
   return (
@@ -76,6 +79,9 @@ function RootShell({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         {children}
+        {/* lovabletoseo:nav-start */}
+        <LovabletoseoNav />
+        {/* lovabletoseo:nav-end */}
         <Scripts />
       </body>
     </html>
