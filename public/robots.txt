@@ -1,0 +1,5 @@
+# lovabletoseo:managed
+User-agent: *
+Allow: /
+
+Sitemap: https://flowmetrics-landing-page.lovable.app/sitemap.xml
