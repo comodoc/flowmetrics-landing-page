@@ -29,14 +29,18 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "flowmetricsorg" },
+      { name: "description", content: "FlowMetrics landing page showcases a SaaS analytics tool for B2B marketing teams." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "flowmetricsorg" },
+      { property: "og:description", content: "FlowMetrics landing page showcases a SaaS analytics tool for B2B marketing teams." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "flowmetricsorg" },
+      { name: "twitter:description", content: "FlowMetrics landing page showcases a SaaS analytics tool for B2B marketing teams." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/51272bfb-f312-4b1b-854a-508ac922ba01/id-preview-69b16e07--512c0d94-c286-4873-91a7-3b1b4b3de484.lovable.app-1777120939908.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/51272bfb-f312-4b1b-854a-508ac922ba01/id-preview-69b16e07--512c0d94-c286-4873-91a7-3b1b4b3de484.lovable.app-1777120939908.png" },
     ],
     links: [
       {
