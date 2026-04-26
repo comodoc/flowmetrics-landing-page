@@ -2,6 +2,9 @@ import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/r
 
 import appCss from "../styles.css?url";
 
+/* lovabletoseo:import-start */
+import { lovabletoseoMeta, lovabletoseoLinks, lovabletoseoScripts } from "@/lovabletoseo/meta";
+/* lovabletoseo:import-end */
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -41,12 +44,23 @@ export const Route = createRootRoute({
       { name: "twitter:description", content: "FlowMetrics landing page showcases a SaaS analytics tool for B2B marketing teams." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/51272bfb-f312-4b1b-854a-508ac922ba01/id-preview-69b16e07--512c0d94-c286-4873-91a7-3b1b4b3de484.lovable.app-1777120939908.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/51272bfb-f312-4b1b-854a-508ac922ba01/id-preview-69b16e07--512c0d94-c286-4873-91a7-3b1b4b3de484.lovable.app-1777120939908.png" },
+      // lovabletoseo:start
+      ...lovabletoseoMeta,
+      // lovabletoseo:end
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
+      // lovabletoseo:start
+      ...lovabletoseoLinks,
+      // lovabletoseo:end
+    ],
+    scripts: [
+      // lovabletoseo:start
+      ...lovabletoseoScripts,
+      // lovabletoseo:end
     ],
   }),
   shellComponent: RootShell,
